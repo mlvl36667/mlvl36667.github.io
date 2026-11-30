@@ -94,6 +94,9 @@ a:hover { text-decoration: underline; }
 .project-card h3 a { color: var(--text); }
 .project-card h3 a:hover { color: var(--accent); text-decoration: none; }
 .project-card p { font-size: 0.92rem; margin-bottom: 0.4rem; }
+.project-card > p:not(.muted) { font-size: 1rem; }
+.project-features { margin-top: 0.75rem; padding-inline-start: 1.25rem; }
+.project-features li + li { margin-top: 0.5rem; }
 
 /* Teaching & Supervision grid */
 .teaching-supervision-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
