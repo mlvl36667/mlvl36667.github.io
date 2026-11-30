@@ -62,11 +62,23 @@ a:hover { text-decoration: underline; }
 .timeline dd { margin: 0; }
 
 /* Publications */
+.publication-subtitle { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.75rem; }
+.featured-publications { display: grid; gap: 0.75rem; margin-bottom: 2rem; }
+.featured-publication {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+.featured-publication h4 { font-size: 1.05rem; line-height: 1.4; margin: 0.25rem 0 0.5rem; }
+.featured-publication h4 a { text-decoration: underline; text-underline-offset: 0.15em; }
+.featured-publication-venue { color: var(--text-muted); font-size: 0.9rem; font-weight: 600; }
 .pub { padding: 1.2rem 0; border-bottom: 1px solid var(--border); }
 .pub:last-child { border-bottom: none; }
-.pub h3 { font-size: 1rem; font-weight: 600; line-height: 1.4; margin-bottom: 0.3rem; }
-.pub h3 a { color: var(--text); }
-.pub h3 a:hover { color: var(--accent); }
+.pub :is(h3, h4) { font-size: 1rem; font-weight: 600; line-height: 1.4; margin-bottom: 0.3rem; }
+.pub :is(h3, h4) a { color: var(--text); }
+.pub :is(h3, h4) a:hover { color: var(--accent); }
 .pub-authors { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.15rem; }
 .pub-venue { font-size: 0.85rem; color: var(--text-muted); font-style: italic; }
 .pub-links { margin-top: 0.4rem; display: flex; gap: 1rem; }
