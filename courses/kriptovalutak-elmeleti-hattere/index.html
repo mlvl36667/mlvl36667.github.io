@@ -253,7 +253,29 @@
 
       <section class="exam-topics" id="vizsga">
         <h2 class="exam-title">Vizsga tételsor</h2>
-        <p class="exam-intro muted">A tételsor hamarosan.</p>
+        <p class="exam-intro muted">Kidolgozandó tételek a félév anyagából.</p>
+        <ol class="topic-list">
+          <li><details class="topic"><summary>1. Csoportok, testek, diszkrét logaritmus, Diffie–Hellman és RSA</summary><div class="topic-body"><p>Csoport, test, Galois-test; a diszkrét logaritmus problémája; a Diffie–Hellman kulcscsere; az RSA kulcsgenerálása, titkosítása és aláírása; a digitális aláírás követelményei.</p></div></details></li>
+          <li><details class="topic"><summary>2. Prímtesztelés és faktorizáció</summary><div class="topic-body"><p>Brute-force, Eratosztenész szitája, Miller–Rabin, AKS-teszt; a GNFS és a faktorizáció nehézsége.</p></div></details></li>
+          <li><details class="topic"><summary>3. Schnorr-aláírás, Fiat–Shamir heurisztika és DSA</summary><div class="topic-body"><p>A Schnorr-azonosítási protokoll, a Fiat–Shamir transzformáció, a Schnorr- és a DSA-aláírás felépítése és biztonsága.</p></div></details></li>
+          <li><details class="topic"><summary>4. Elliptikus görbék és ECDSA</summary><div class="topic-body"><p>Pontösszeadás és skalárszorzás, az ECDLP, az ECDSA működése, a secp256k1 görbe és gyakorlati szempontok.</p></div></details></li>
+          <li><details class="topic"><summary>5. Threshold kriptográfia és BLS aláírás</summary><div class="topic-body"><p>Shamir titkos megosztás, (t, n) séma, threshold ECDSA, presignature, FROST; bilineáris párosítás, BLS aláírás és aláírás-aggregáció.</p></div></details></li>
+          <li><details class="topic"><summary>6. Shor algoritmusa</summary><div class="topic-body"><p>Rendkeresés és perióduskeresés, moduláris hatványozás, kvantum Fourier-transzformáció, prímtényezős felbontás és az ECDLP támadása.</p></div></details></li>
+          <li><details class="topic"><summary>7. Grover algoritmusa és a posztkvantum sémák</summary><div class="topic-body"><p>Preimage-keresés és ütközéskeresés (születésnap-paradoxon); ML-KEM, ML-DSA, SLH-DSA; rácsalapú és hash-alapú kriptográfia.</p></div></details></li>
+          <li><details class="topic"><summary>8. A pénz és a megbízható számítások</summary><div class="topic-body"><p>A pénz fogalma és története, állapotgép-replikáció, Lamport logikai órái, bizánci tábornokok problémája, dupla-költés, elosztott főkönyv.</p></div></details></li>
+          <li><details class="topic"><summary>9. Konszenzus mechanizmusok</summary><div class="topic-body"><p>A blokklánc alapstruktúrája, proof-of-work, proof-of-stake, PBFT, Tendermint és az FLP lehetetlenségi tétel.</p></div></details></li>
+          <li><details class="topic"><summary>10. Proof-of-space, Chia és Helium</summary><div class="topic-body"><p>Hellman time-memory trade-off, proof-of-space és proof-of-spacetime, VDF, a Chia plotolása és a short range replotting támadás; a Helium proof-of-coverage.</p></div></details></li>
+          <li><details class="topic"><summary>11. PoW bányászat és önző bányászat</summary><div class="topic-body"><p>A Bitcoin biztonsági modellje, ASIC, energiafogyasztás, reorganizáció, selfish mining Markov-lánc modellje, BDoS és cryptojacking.</p></div></details></li>
+          <li><details class="topic"><summary>12. RANDAO és a manipulációja elleni védekezés</summary><div class="topic-body"><p>RANDAO és randao_reveal, selfish mixing és forking támadás, MDP-modell; időzáras titkosítás (tlock, drand, küszöb-BLS).</p></div></details></li>
+          <li><details class="topic"><summary>13. AMM-ek, LVR és CEX–DEX arbitrázs</summary><div class="topic-body"><p>Konstans szorzat AMM, az LVR levezetése (Itô-formula, kvadratikus variáció), díjak szerepe; árugrások, arbitrázsmentes díjsáv, stacionárius eloszlás.</p></div></details></li>
+          <li><details class="topic"><summary>14. Uniswap V3 és V4</summary><div class="topic-body"><p>Koncentrált likviditás, ársáv, aktív likviditás, díjszintek; V4 singleton, flash accounting, hookok és dinamikus díjak.</p></div></details></li>
+          <li><details class="topic"><summary>15. DeFi hitelezési protokollok és likvidálás</summary><div class="topic-body"><p>Morpho Blue és Vaults, Aave V3, Compound V3; kihasználtság, kamatmodell, LTV és LLTV, egészségi mutató, kényszerértékesítés.</p></div></details></li>
+          <li><details class="topic"><summary>16. MEV és a Proposer-Builder Separation</summary><div class="topic-body"><p>Front-running, back-running, sandwich-támadás, PBS, MEV-Boost, ePBS, titkosított mempool, FOCIL, cenzúra-ellenállás.</p></div></details></li>
+          <li><details class="topic"><summary>17. P2P hálózat és blokkterjesztés</summary><div class="topic-body"><p>GossipSub, SPREAD, CHAMP, szegmentált terjesztés, payload diffusion, SEACAST; adat-elérhetőségi mintavételezés (FullDAS, RowDAS).</p></div></details></li>
+          <li><details class="topic"><summary>18. KZG-commitmentek és az L2-rollupok</summary><div class="topic-body"><p>KZG-commitment, strukturált nyilvános paraméterek, hányadospolinom, pontérték-bizonyíték; blobok, EIP-4844, PeerDAS, adat-elérhetőség.</p></div></details></li>
+          <li><details class="topic"><summary>19. Monero I.: gyűrű-aláírások és anonimitás</summary><div class="topic-body"><p>CryptoNote, gyűrű-aláírások, CLSAG, key image, csali kimenetek, rejtett címek; a küldő és a fogadó elrejtése.</p></div></details></li>
+          <li><details class="topic"><summary>20. Monero II.: RingCT, RandomX és szabályozás</summary><div class="topic-body"><p>Pedersen-commitment, tartománybizonyíték, Bulletproofs+, RandomX; tőzsdei kereskedés, KYC/AML és MiCA.</p></div></details></li>
+        </ol>
       </section>
 
       <section class="references" id="hivatkozasok">
