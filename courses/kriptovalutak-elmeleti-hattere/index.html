@@ -330,7 +330,7 @@
           var r = rnd();
           out.textContent = r;
           var clone = topics[r - 1].parentNode.cloneNode(true);
-          clone.removeAttribute('open');
+          clone.setAttribute('open', '');
           topicEl.appendChild(clone);
           count++;
           hint.textContent = count + '. sorsolás';
