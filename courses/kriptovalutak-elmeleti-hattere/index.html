@@ -278,6 +278,15 @@
         </ol>
       </section>
 
+      <section class="rng" id="veletlenszam">
+        <h2 class="exam-title">Véletlenszám-generátor</h2>
+        <p class="exam-intro muted">Pszeudovéletlen egész szám 1 és 20 között.</p>
+        <div class="rng-box">
+          <button type="button" class="rng-btn" id="rng-btn">Generálás</button>
+          <output class="rng-result" id="rng-result" aria-live="polite">–</output>
+        </div>
+      </section>
+
       <section class="references" id="hivatkozasok">
         <h2 class="exam-title">Hivatkozások / References</h2>
         <div class="ref-downloads">
@@ -296,6 +305,12 @@
     <p>&copy; 2026 Bence Ladóczki</p>
   </div>
 </footer>
+
+<script>
+  document.getElementById('rng-btn').addEventListener('click', function () {
+    document.getElementById('rng-result').textContent = Math.floor(Math.random() * 20) + 1;
+  });
+</script>
 
 </body>
 </html>

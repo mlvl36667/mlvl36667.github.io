@@ -133,3 +133,13 @@
 .ref-btn-text { display: flex; flex-direction: column; }
 .ref-btn-text strong { color: var(--text); font-size: 0.95rem; }
 .ref-btn-text .muted { font-size: 0.82rem; }
+
+/* Random number generator */
+.rng { margin-top: 2.5rem; }
+.rng-box { display: flex; align-items: center; gap: 1.2rem; }
+.rng-btn {
+  font: inherit; font-weight: 600; color: #fff; background: var(--accent);
+  border: 0; border-radius: 6px; padding: 0.6rem 1.2rem; cursor: pointer;
+}
+.rng-btn:hover { opacity: 0.9; }
+.rng-result { font-size: 2rem; font-weight: 700; min-width: 3ch; }
