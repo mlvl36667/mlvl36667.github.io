@@ -314,13 +314,13 @@
     var disp = document.getElementById('rng-display');
     var hint = document.getElementById('rng-hint');
     var topicEl = document.getElementById('rng-topic');
-    var topics = document.querySelectorAll('.topic summary');
+    var topics = document.querySelectorAll('.topic-list .topic summary');
     var count = 0, busy = false;
     function rnd() { return Math.floor(Math.random() * topics.length) + 1; }
     btn.addEventListener('click', function () {
       if (busy) return;
       busy = true; btn.disabled = true;
-      topicEl.textContent = '';
+      topicEl.innerHTML = '';
       disp.classList.remove('rng-done'); disp.classList.add('rng-rolling');
       var ticks = 0;
       var t = setInterval(function () {
@@ -329,7 +329,9 @@
           clearInterval(t);
           var r = rnd();
           out.textContent = r;
-          topicEl.textContent = topics[r - 1].textContent;
+          var clone = topics[r - 1].parentNode.cloneNode(true);
+          clone.removeAttribute('open');
+          topicEl.appendChild(clone);
           count++;
           hint.textContent = count + '. sorsolás';
           disp.classList.remove('rng-rolling'); disp.classList.add('rng-done');
