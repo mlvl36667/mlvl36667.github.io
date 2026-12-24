@@ -282,6 +282,7 @@
         <h2 class="exam-title">Tétel sorsoló</h2>
         <div class="rng-card">
           <div class="rng-display" id="rng-display"><output class="rng-result" id="rng-result" aria-live="polite">?</output></div>
+          <p class="rng-topic" id="rng-topic" aria-live="polite"></p>
           <button type="button" class="rng-btn" id="rng-btn"><span class="rng-btn-icon">🎲</span> Generálás</button>
           <p class="rng-hint muted" id="rng-hint">Kattints a gombra a sorsoláshoz</p>
         </div>
@@ -312,11 +313,14 @@
     var out = document.getElementById('rng-result');
     var disp = document.getElementById('rng-display');
     var hint = document.getElementById('rng-hint');
+    var topicEl = document.getElementById('rng-topic');
+    var topics = document.querySelectorAll('.topic summary');
     var count = 0, busy = false;
-    function rnd() { return Math.floor(Math.random() * 20) + 1; }
+    function rnd() { return Math.floor(Math.random() * topics.length) + 1; }
     btn.addEventListener('click', function () {
       if (busy) return;
       busy = true; btn.disabled = true;
+      topicEl.textContent = '';
       disp.classList.remove('rng-done'); disp.classList.add('rng-rolling');
       var ticks = 0;
       var t = setInterval(function () {
@@ -325,6 +329,7 @@
           clearInterval(t);
           var r = rnd();
           out.textContent = r;
+          topicEl.textContent = topics[r - 1].textContent;
           count++;
           hint.textContent = count + '. sorsolás';
           disp.classList.remove('rng-rolling'); disp.classList.add('rng-done');
