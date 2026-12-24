@@ -281,9 +281,10 @@
       <section class="rng" id="veletlenszam">
         <h2 class="exam-title">Véletlenszám-generátor</h2>
         <p class="exam-intro muted">Pszeudovéletlen egész szám 1 és 20 között.</p>
-        <div class="rng-box">
-          <button type="button" class="rng-btn" id="rng-btn">Generálás</button>
-          <output class="rng-result" id="rng-result" aria-live="polite">–</output>
+        <div class="rng-card">
+          <div class="rng-display" id="rng-display"><output class="rng-result" id="rng-result" aria-live="polite">?</output></div>
+          <button type="button" class="rng-btn" id="rng-btn"><span class="rng-btn-icon">🎲</span> Generálás</button>
+          <p class="rng-hint muted" id="rng-hint">Kattints a gombra a sorsoláshoz</p>
         </div>
       </section>
 
@@ -307,9 +308,32 @@
 </footer>
 
 <script>
-  document.getElementById('rng-btn').addEventListener('click', function () {
-    document.getElementById('rng-result').textContent = Math.floor(Math.random() * 20) + 1;
-  });
+  (function () {
+    var btn = document.getElementById('rng-btn');
+    var out = document.getElementById('rng-result');
+    var disp = document.getElementById('rng-display');
+    var hint = document.getElementById('rng-hint');
+    var count = 0, busy = false;
+    function rnd() { return Math.floor(Math.random() * 20) + 1; }
+    btn.addEventListener('click', function () {
+      if (busy) return;
+      busy = true; btn.disabled = true;
+      disp.classList.remove('rng-done'); disp.classList.add('rng-rolling');
+      var ticks = 0;
+      var t = setInterval(function () {
+        out.textContent = rnd();
+        if (++ticks >= 12) {
+          clearInterval(t);
+          var r = rnd();
+          out.textContent = r;
+          count++;
+          hint.textContent = count + '. sorsolás';
+          disp.classList.remove('rng-rolling'); disp.classList.add('rng-done');
+          busy = false; btn.disabled = false;
+        }
+      }, 60);
+    });
+  })();
 </script>
 
 </body>
